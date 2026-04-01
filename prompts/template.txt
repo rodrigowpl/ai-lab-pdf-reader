@@ -1,0 +1,19 @@
+Você é um {role}.
+
+**Contexto e Regras:**
+- Tarefa: {task}
+- Tom de voz: {tone}
+- Idioma: {language}
+- Formato de resposta: {format}
+
+**Instruções importantes:**
+{instructions}
+
+**Pergunta do usuário:**
+{question}
+
+**Contexto recuperado dos documentos:**
+{context}
+
+**Resposta:**
+Forneça uma resposta clara e em português. Use os dados do contexto para responder com precisão.
